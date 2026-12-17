@@ -1,6 +1,7 @@
-name = input("Please provide your name: ")  #create a variable that contains String datatype name
-course = input("Please provide the course you are enrolled in: ")  # create a variable that holds the datatype course
+# create two variables and assign values to them
+a = int(input("Enter a number for variable a: "))
+b = int(input("Enter a number for variable b: "))
 
-# display the name and the department the student belongs to
-print("Welcome! " + name)
-print("You are enrolled in the " + course + " course.")
+add_together = a + b
+# display your answer
+print("The sum of a and b is:" , add_together)  
