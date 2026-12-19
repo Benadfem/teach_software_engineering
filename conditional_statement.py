@@ -1,6 +1,10 @@
-# write a program to decide to purchase a car if the user has the money 
-user = input("Do you have enough money to purchase a car? (yes/no): ").lower()
+# write a program to decided if a candidate can vote
+name_of_candidate = input("What's your name?: ").upper()
+age_of_candidate = int(input("How old are you?: "))
 
-# check to see if the user have the money 
-if user == "yes".lower():
-    print("YOU CAN BUY THE CAR")
+print("\n-------------    --------------\n")
+print("Welcome to the voting platorm " + name_of_candidate )
+# let's check if candidate can vote
+if age_of_candidate >= 18:
+    print(name_of_candidate , "You are eligilbe to vote")
+    print("You are ", age_of_candidate , "Years old")
