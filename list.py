@@ -4,17 +4,38 @@ goods = ["Pepsi", "Coke", "Fanta", "Sprite",
          "Mountain Dew", "wine"] # initialised a list variable 
 
 print("This are the items in the list:\n", goods) # this will print the whole list
+new_goods = goods[5]= "33" # this will change the value of the 5th index in the list
+print("\n", goods)
+print(new_goods)
 
-# let's get to know the postion of each element 
-item1 = goods[0] # this will get the first element of the list
-item2 = goods[1] # this will get the second element of the list 
-print()
-print(goods[8])
+# Add  new item to the list 
+goods.append("Red Bull") # this will add a new item to the list
+print("\n", goods)
+print("\n", goods[-1])
 
-# we can figure an item from the end of a list even without knowing the lenght of the list 
-print()
-print(goods[-3])# this prints the last element in the list 
+new_stock = goods
+print(new_stock)
+new_stock[1]= "American Cola"
+print(new_stock)
 
-item3 = goods[2] # this will get the third element of the list
-if item3:
-    print("The third element of the list is", item3)
+new_stock = goods
+print(new_stock)
+new_stock[6] = "Bigi tropical"
+print(new_stock)
+
+# Inserting element
+new_stock.insert(4, "Trophy")
+print(new_stock)
+
+# applying different types of item removal
+del new_stock[6] # del an item by the number of its index
+print( new_stock)
+new_stock.remove("Goldberg") # removes an item by its name
+
+print(new_stock)
+# using pop()
+deleted_value = new_stock.pop() # removes items from the last index of the list 
+print(deleted_value)
+print(new_stock)
+new_stock.pop(-2)
+print(new_stock)
